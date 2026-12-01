@@ -9,7 +9,7 @@
   - [fishtechy sagemaker pipelines](https://github.com/shrigsuman/fishtechy-sagemaker-pipelines)
 
 ## :fire: My Stats:
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=s-4-m-a-n&theme=horizon&hide_border=true&dates=DDCC25)](https://git.io/streak-stats)
+[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=shrigsuman&theme=horizon&hide_border=true&dates=DDCC25)](https://git.io/streak-stats)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=s-4-m-a-n&theme=radical&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=shrigsuman&theme=radical&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
 
